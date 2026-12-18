@@ -10,7 +10,7 @@ Tes sprites, sons, images, modèles 3D, polices et PDF sont éparpillés sur tou
 
 | | |
 |---|---|
-| Plateformes | Windows 10 et plus · Android 7 et plus |
+| Plateformes | Windows 10 et plus · Linux 64 bits, Steam Deck compris · Android 7 et plus |
 | Prix | Gratuit, avec une version Pro débloquée par un achat unique (12,99 €), sans abonnement |
 | Réseau | 100 % hors-ligne : pas de compte, pas de pub, pas de pistage |
 | Où le trouver | [itch.io](https://blancroc.itch.io/argus) · Google Play : bientôt |
@@ -42,7 +42,7 @@ Tes sprites, sons, images, modèles 3D, polices et PDF sont éparpillés sur tou
 | | Les statistiques de collection |
 | | L'export et la conversion par lot |
 
-Un seul achat, à vie, mises à jour comprises. La même clé sert sur Windows et sur Android.
+Un seul achat, à vie, mises à jour comprises. La même clé sert sur Windows, sur Linux et sur Android.
 
 ## À propos de ce dépôt
 

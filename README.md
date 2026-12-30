@@ -11,7 +11,7 @@ Your sprites, sounds, images, 3D models, fonts and PDFs are scattered across eve
 | | |
 |---|---|
 | Platforms | Windows 10 and newer · Linux 64-bit, Steam Deck included · Android 7 and newer |
-| Price | Free, with a one-time Pro unlock (€12.99), no subscription |
+| Price | Free, with a one-time Pro unlock, no subscription |
 | Network | 100% offline: no account, no ads, no tracking |
 | Get it | [itch.io](https://blancroc.itch.io/argus) · Google Play: coming soon |
 | More | [blancroc.com/argus](https://blancroc.com/argus/) · [User guide (PDF, in French)](docs/Argus_Guide.pdf) |

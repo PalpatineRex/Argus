@@ -11,7 +11,7 @@ Tes sprites, sons, images, modèles 3D, polices et PDF sont éparpillés sur tou
 | | |
 |---|---|
 | Plateformes | Windows 10 et plus · Linux 64 bits, Steam Deck compris · Android 7 et plus |
-| Prix | Gratuit, avec une version Pro débloquée par un achat unique (12,99 €), sans abonnement |
+| Prix | Gratuit, avec une version Pro débloquée par un achat unique, sans abonnement |
 | Réseau | 100 % hors-ligne : pas de compte, pas de pub, pas de pistage |
 | Où le trouver | [itch.io](https://blancroc.itch.io/argus) · Google Play : bientôt |
 | En savoir plus | [blancroc.com/argus](https://blancroc.com/argus/) · [Guide d'utilisation (PDF)](docs/Argus_Guide.pdf) |
